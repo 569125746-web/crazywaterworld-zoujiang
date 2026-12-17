@@ -1,0 +1,1809 @@
+{
+  "source_log": "D:\\Codex\\zoujiang-automation\\logs\\run-20261217-132649.jsonl",
+  "observed_rounds": 74,
+  "extrapolated_rounds": [
+    75,
+    76,
+    77,
+    78,
+    79,
+    80,
+    81,
+    82,
+    83,
+    84,
+    85,
+    86,
+    87,
+    88,
+    89,
+    90,
+    91,
+    92,
+    93,
+    94,
+    95,
+    96,
+    97,
+    98,
+    99,
+    100,
+    101,
+    102,
+    103,
+    104,
+    105,
+    106,
+    107,
+    108,
+    109,
+    110,
+    111,
+    112,
+    113,
+    114,
+    115,
+    116,
+    117
+  ],
+  "waves": {
+    "1": {
+      "enemies": [
+        {
+          "kind": "small",
+          "row": 1,
+          "hp": 1,
+          "cols": [
+            0
+          ]
+        }
+      ],
+      "items": []
+    },
+    "2": {
+      "enemies": [
+        {
+          "kind": "small",
+          "row": 1,
+          "hp": 1,
+          "cols": [
+            4
+          ]
+        }
+      ],
+      "items": []
+    },
+    "3": {
+      "enemies": [
+        {
+          "kind": "small",
+          "row": 1,
+          "hp": 1,
+          "cols": [
+            2
+          ]
+        }
+      ],
+      "items": []
+    },
+    "4": {
+      "enemies": [
+        {
+          "kind": "small",
+          "row": 1,
+          "hp": 1,
+          "cols": [
+            3
+          ]
+        }
+      ],
+      "items": []
+    },
+    "5": {
+      "enemies": [
+        {
+          "kind": "small",
+          "row": 1,
+          "hp": 1,
+          "cols": [
+            1
+          ]
+        }
+      ],
+      "items": [
+        {
+          "kind": "jar",
+          "row": 1,
+          "col": 0
+        }
+      ]
+    },
+    "6": {
+      "enemies": [
+        {
+          "kind": "small",
+          "row": 1,
+          "hp": 1,
+          "cols": [
+            0
+          ]
+        }
+      ],
+      "items": []
+    },
+    "7": {
+      "enemies": [
+        {
+          "kind": "small",
+          "row": 1,
+          "hp": 2,
+          "cols": [
+            0
+          ]
+        }
+      ],
+      "items": []
+    },
+    "8": {
+      "enemies": [
+        {
+          "kind": "small",
+          "row": 1,
+          "hp": 1,
+          "cols": [
+            2
+          ]
+        }
+      ],
+      "items": []
+    },
+    "9": {
+      "enemies": [
+        {
+          "kind": "big",
+          "row": 1,
+          "hp": 4,
+          "cols": [
+            0,
+            1
+          ]
+        },
+        {
+          "kind": "small",
+          "row": 1,
+          "hp": 2,
+          "cols": [
+            4
+          ]
+        }
+      ],
+      "items": []
+    },
+    "10": {
+      "enemies": [
+        {
+          "kind": "small",
+          "row": 1,
+          "hp": 1,
+          "cols": [
+            3
+          ]
+        }
+      ],
+      "items": []
+    },
+    "11": {
+      "enemies": [
+        {
+          "kind": "small",
+          "row": 1,
+          "hp": 1,
+          "cols": [
+            4
+          ]
+        }
+      ],
+      "items": [
+        {
+          "kind": "scroll",
+          "row": 1,
+          "col": 0
+        }
+      ]
+    },
+    "12": {
+      "enemies": [
+        {
+          "kind": "small",
+          "row": 1,
+          "hp": 1,
+          "cols": [
+            1
+          ]
+        }
+      ],
+      "items": []
+    },
+    "13": {
+      "enemies": [
+        {
+          "kind": "small",
+          "row": 1,
+          "hp": 1,
+          "cols": [
+            4
+          ]
+        }
+      ],
+      "items": []
+    },
+    "14": {
+      "enemies": [
+        {
+          "kind": "small",
+          "row": 1,
+          "hp": 2,
+          "cols": [
+            3
+          ]
+        }
+      ],
+      "items": []
+    },
+    "15": {
+      "enemies": [
+        {
+          "kind": "small",
+          "row": 1,
+          "hp": 3,
+          "cols": [
+            0
+          ]
+        }
+      ],
+      "items": []
+    },
+    "16": {
+      "enemies": [
+        {
+          "kind": "small",
+          "row": 1,
+          "hp": 2,
+          "cols": [
+            4
+          ]
+        }
+      ],
+      "items": []
+    },
+    "17": {
+      "enemies": [
+        {
+          "kind": "small",
+          "row": 1,
+          "hp": 3,
+          "cols": [
+            2
+          ]
+        }
+      ],
+      "items": [
+        {
+          "kind": "jar",
+          "row": 1,
+          "col": 0
+        }
+      ]
+    },
+    "18": {
+      "enemies": [
+        {
+          "kind": "small",
+          "row": 1,
+          "hp": 1,
+          "cols": [
+            3
+          ]
+        }
+      ],
+      "items": []
+    },
+    "19": {
+      "enemies": [
+        {
+          "kind": "small",
+          "row": 1,
+          "hp": 3,
+          "cols": [
+            0
+          ]
+        },
+        {
+          "kind": "big",
+          "row": 1,
+          "hp": 5,
+          "cols": [
+            3,
+            4
+          ]
+        }
+      ],
+      "items": []
+    },
+    "20": {
+      "enemies": [
+        {
+          "kind": "small",
+          "row": 1,
+          "hp": 3,
+          "cols": [
+            1
+          ]
+        }
+      ],
+      "items": [
+        {
+          "kind": "scroll",
+          "row": 1,
+          "col": 0
+        }
+      ]
+    },
+    "21": {
+      "enemies": [
+        {
+          "kind": "small",
+          "row": 1,
+          "hp": 3,
+          "cols": [
+            2
+          ]
+        }
+      ],
+      "items": []
+    },
+    "22": {
+      "enemies": [
+        {
+          "kind": "small",
+          "row": 1,
+          "hp": 3,
+          "cols": [
+            4
+          ]
+        }
+      ],
+      "items": [
+        {
+          "kind": "scroll",
+          "row": 1,
+          "col": 0
+        }
+      ]
+    },
+    "23": {
+      "enemies": [
+        {
+          "kind": "small",
+          "row": 1,
+          "hp": 3,
+          "cols": [
+            1
+          ]
+        }
+      ],
+      "items": [
+        {
+          "kind": "jar",
+          "row": 1,
+          "col": 4
+        }
+      ]
+    },
+    "24": {
+      "enemies": [
+        {
+          "kind": "small",
+          "row": 1,
+          "hp": 4,
+          "cols": [
+            4
+          ]
+        }
+      ],
+      "items": []
+    },
+    "25": {
+      "enemies": [
+        {
+          "kind": "small",
+          "row": 1,
+          "hp": 5,
+          "cols": [
+            0
+          ]
+        }
+      ],
+      "items": [
+        {
+          "kind": "jar",
+          "row": 1,
+          "col": 2
+        }
+      ]
+    },
+    "26": {
+      "enemies": [
+        {
+          "kind": "small",
+          "row": 1,
+          "hp": 6,
+          "cols": [
+            2
+          ]
+        }
+      ],
+      "items": []
+    },
+    "27": {
+      "enemies": [
+        {
+          "kind": "small",
+          "row": 1,
+          "hp": 8,
+          "cols": [
+            4
+          ]
+        }
+      ],
+      "items": []
+    },
+    "28": {
+      "enemies": [
+        {
+          "kind": "small",
+          "row": 1,
+          "hp": 7,
+          "cols": [
+            0
+          ]
+        }
+      ],
+      "items": [
+        {
+          "kind": "jar",
+          "row": 1,
+          "col": 2
+        }
+      ]
+    },
+    "29": {
+      "enemies": [
+        {
+          "kind": "small",
+          "row": 1,
+          "hp": 8,
+          "cols": [
+            2
+          ]
+        },
+        {
+          "kind": "big",
+          "row": 1,
+          "hp": 12,
+          "cols": [
+            3,
+            4
+          ]
+        }
+      ],
+      "items": []
+    },
+    "30": {
+      "enemies": [
+        {
+          "kind": "small",
+          "row": 1,
+          "hp": 7,
+          "cols": [
+            1
+          ]
+        }
+      ],
+      "items": [
+        {
+          "kind": "scroll",
+          "row": 1,
+          "col": 0
+        }
+      ]
+    },
+    "31": {
+      "enemies": [
+        {
+          "kind": "small",
+          "row": 1,
+          "hp": 8,
+          "cols": [
+            4
+          ]
+        }
+      ],
+      "items": []
+    },
+    "32": {
+      "enemies": [
+        {
+          "kind": "small",
+          "row": 1,
+          "hp": 7,
+          "cols": [
+            1
+          ]
+        }
+      ],
+      "items": []
+    },
+    "33": {
+      "enemies": [
+        {
+          "kind": "small",
+          "row": 1,
+          "hp": 9,
+          "cols": [
+            2
+          ]
+        }
+      ],
+      "items": []
+    },
+    "34": {
+      "enemies": [],
+      "items": []
+    },
+    "35": {
+      "enemies": [
+        {
+          "kind": "small",
+          "row": 1,
+          "hp": 8,
+          "cols": [
+            0
+          ]
+        },
+        {
+          "kind": "small",
+          "row": 2,
+          "hp": 6,
+          "cols": [
+            2
+          ]
+        }
+      ],
+      "items": []
+    },
+    "36": {
+      "enemies": [],
+      "items": []
+    },
+    "37": {
+      "enemies": [
+        {
+          "kind": "small",
+          "row": 1,
+          "hp": 9,
+          "cols": [
+            4
+          ]
+        },
+        {
+          "kind": "small",
+          "row": 2,
+          "hp": 6,
+          "cols": [
+            2
+          ]
+        }
+      ],
+      "items": [
+        {
+          "kind": "jar",
+          "row": 1,
+          "col": 0
+        },
+        {
+          "kind": "jar",
+          "row": 2,
+          "col": 0
+        }
+      ]
+    },
+    "38": {
+      "enemies": [
+        {
+          "kind": "small",
+          "row": 1,
+          "hp": 11,
+          "cols": [
+            2
+          ]
+        }
+      ],
+      "items": []
+    },
+    "39": {
+      "enemies": [
+        {
+          "kind": "small",
+          "row": 1,
+          "hp": 13,
+          "cols": [
+            1
+          ]
+        },
+        {
+          "kind": "big",
+          "row": 1,
+          "hp": 16,
+          "cols": [
+            2,
+            3
+          ]
+        }
+      ],
+      "items": []
+    },
+    "40": {
+      "enemies": [],
+      "items": []
+    },
+    "41": {
+      "enemies": [
+        {
+          "kind": "small",
+          "row": 1,
+          "hp": 11,
+          "cols": [
+            2
+          ]
+        },
+        {
+          "kind": "small",
+          "row": 2,
+          "hp": 11,
+          "cols": [
+            1
+          ]
+        }
+      ],
+      "items": [
+        {
+          "kind": "scroll",
+          "row": 2,
+          "col": 4
+        }
+      ]
+    },
+    "42": {
+      "enemies": [
+        {
+          "kind": "small",
+          "row": 1,
+          "hp": 12,
+          "cols": [
+            0
+          ]
+        }
+      ],
+      "items": []
+    },
+    "43": {
+      "enemies": [
+        {
+          "kind": "small",
+          "row": 1,
+          "hp": 12,
+          "cols": [
+            3
+          ]
+        }
+      ],
+      "items": []
+    },
+    "44": {
+      "enemies": [
+        {
+          "kind": "small",
+          "row": 1,
+          "hp": 13,
+          "cols": [
+            2
+          ]
+        }
+      ],
+      "items": [
+        {
+          "kind": "jar",
+          "row": 1,
+          "col": 1
+        }
+      ]
+    },
+    "45": {
+      "enemies": [
+        {
+          "kind": "small",
+          "row": 1,
+          "hp": 13,
+          "cols": [
+            2
+          ]
+        }
+      ],
+      "items": []
+    },
+    "46": {
+      "enemies": [
+        {
+          "kind": "small",
+          "row": 1,
+          "hp": 15,
+          "cols": [
+            4
+          ]
+        }
+      ],
+      "items": []
+    },
+    "47": {
+      "enemies": [
+        {
+          "kind": "small",
+          "row": 1,
+          "hp": 13,
+          "cols": [
+            2
+          ]
+        }
+      ],
+      "items": []
+    },
+    "48": {
+      "enemies": [
+        {
+          "kind": "small",
+          "row": 1,
+          "hp": 16,
+          "cols": [
+            4
+          ]
+        }
+      ],
+      "items": []
+    },
+    "49": {
+      "enemies": [
+        {
+          "kind": "big",
+          "row": 1,
+          "hp": 20,
+          "cols": [
+            0,
+            1
+          ]
+        },
+        {
+          "kind": "small",
+          "row": 1,
+          "hp": 16,
+          "cols": [
+            3
+          ]
+        }
+      ],
+      "items": []
+    },
+    "50": {
+      "enemies": [],
+      "items": []
+    },
+    "51": {
+      "enemies": [
+        {
+          "kind": "small",
+          "row": 1,
+          "hp": 14,
+          "cols": [
+            0
+          ]
+        },
+        {
+          "kind": "small",
+          "row": 2,
+          "hp": 11,
+          "cols": [
+            4
+          ]
+        }
+      ],
+      "items": [
+        {
+          "kind": "scroll",
+          "row": 2,
+          "col": 2
+        }
+      ]
+    },
+    "52": {
+      "enemies": [
+        {
+          "kind": "small",
+          "row": 1,
+          "hp": 14,
+          "cols": [
+            1
+          ]
+        }
+      ],
+      "items": [
+        {
+          "kind": "scroll",
+          "row": 1,
+          "col": 2
+        }
+      ]
+    },
+    "53": {
+      "enemies": [
+        {
+          "kind": "small",
+          "row": 1,
+          "hp": 14,
+          "cols": [
+            4
+          ]
+        }
+      ],
+      "items": []
+    },
+    "54": {
+      "enemies": [
+        {
+          "kind": "small",
+          "row": 1,
+          "hp": 15,
+          "cols": [
+            4
+          ]
+        }
+      ],
+      "items": []
+    },
+    "55": {
+      "enemies": [
+        {
+          "kind": "small",
+          "row": 1,
+          "hp": 17,
+          "cols": [
+            3
+          ]
+        }
+      ],
+      "items": []
+    },
+    "56": {
+      "enemies": [],
+      "items": []
+    },
+    "57": {
+      "enemies": [
+        {
+          "kind": "small",
+          "row": 1,
+          "hp": 18,
+          "cols": [
+            4
+          ]
+        },
+        {
+          "kind": "small",
+          "row": 2,
+          "hp": 17,
+          "cols": [
+            1
+          ]
+        }
+      ],
+      "items": [
+        {
+          "kind": "scroll",
+          "row": 1,
+          "col": 3
+        }
+      ]
+    },
+    "58": {
+      "enemies": [
+        {
+          "kind": "small",
+          "row": 1,
+          "hp": 18,
+          "cols": [
+            1
+          ]
+        }
+      ],
+      "items": [
+        {
+          "kind": "scroll",
+          "row": 1,
+          "col": 4
+        }
+      ]
+    },
+    "59": {
+      "enemies": [
+        {
+          "kind": "small",
+          "row": 1,
+          "hp": 17,
+          "cols": [
+            1
+          ]
+        },
+        {
+          "kind": "big",
+          "row": 1,
+          "hp": 26,
+          "cols": [
+            3,
+            4
+          ]
+        }
+      ],
+      "items": []
+    },
+    "60": {
+      "enemies": [
+        {
+          "kind": "small",
+          "row": 1,
+          "hp": 17,
+          "cols": [
+            1
+          ]
+        }
+      ],
+      "items": []
+    },
+    "61": {
+      "enemies": [
+        {
+          "kind": "small",
+          "row": 1,
+          "hp": 16,
+          "cols": [
+            1
+          ]
+        }
+      ],
+      "items": []
+    },
+    "62": {
+      "enemies": [
+        {
+          "kind": "small",
+          "row": 1,
+          "hp": 17,
+          "cols": [
+            0
+          ]
+        }
+      ],
+      "items": [
+        {
+          "kind": "scroll",
+          "row": 1,
+          "col": 1
+        }
+      ]
+    },
+    "63": {
+      "enemies": [
+        {
+          "kind": "small",
+          "row": 1,
+          "hp": 20,
+          "cols": [
+            0
+          ]
+        }
+      ],
+      "items": []
+    },
+    "64": {
+      "enemies": [
+        {
+          "kind": "small",
+          "row": 1,
+          "hp": 20,
+          "cols": [
+            3
+          ]
+        }
+      ],
+      "items": []
+    },
+    "65": {
+      "enemies": [
+        {
+          "kind": "small",
+          "row": 1,
+          "hp": 18,
+          "cols": [
+            4
+          ]
+        }
+      ],
+      "items": [
+        {
+          "kind": "jar",
+          "row": 1,
+          "col": 0
+        }
+      ]
+    },
+    "66": {
+      "enemies": [
+        {
+          "kind": "small",
+          "row": 1,
+          "hp": 20,
+          "cols": [
+            4
+          ]
+        }
+      ],
+      "items": []
+    },
+    "67": {
+      "enemies": [
+        {
+          "kind": "small",
+          "row": 1,
+          "hp": 19,
+          "cols": [
+            1
+          ]
+        }
+      ],
+      "items": []
+    },
+    "68": {
+      "enemies": [
+        {
+          "kind": "small",
+          "row": 1,
+          "hp": 20,
+          "cols": [
+            0
+          ]
+        }
+      ],
+      "items": []
+    },
+    "69": {
+      "enemies": [],
+      "items": []
+    },
+    "70": {
+      "enemies": [
+        {
+          "kind": "small",
+          "row": 2,
+          "hp": 20,
+          "cols": [
+            0
+          ]
+        },
+        {
+          "kind": "big",
+          "row": 2,
+          "hp": 28,
+          "cols": [
+            1,
+            2
+          ]
+        }
+      ],
+      "items": [
+        {
+          "kind": "scroll",
+          "row": 2,
+          "col": 4
+        }
+      ]
+    },
+    "71": {
+      "enemies": [],
+      "items": []
+    },
+    "72": {
+      "enemies": [
+        {
+          "kind": "small",
+          "row": 1,
+          "hp": 20,
+          "cols": [
+            3
+          ]
+        }
+      ],
+      "items": [
+        {
+          "kind": "scroll",
+          "row": 1,
+          "col": 0
+        }
+      ]
+    },
+    "73": {
+      "enemies": [
+        {
+          "kind": "small",
+          "row": 1,
+          "hp": 19,
+          "cols": [
+            0
+          ]
+        }
+      ],
+      "items": []
+    },
+    "74": {
+      "enemies": [
+        {
+          "kind": "small",
+          "row": 1,
+          "hp": 20,
+          "cols": [
+            2
+          ]
+        }
+      ],
+      "items": [
+        {
+          "kind": "scroll",
+          "row": 1,
+          "col": 1
+        }
+      ]
+    },
+    "75": {
+      "enemies": [
+        {
+          "kind": "small",
+          "row": 1,
+          "hp": 21,
+          "cols": [
+            4
+          ]
+        }
+      ],
+      "items": [
+        {
+          "kind": "jar",
+          "row": 1,
+          "col": 0
+        }
+      ]
+    },
+    "76": {
+      "enemies": [
+        {
+          "kind": "small",
+          "row": 1,
+          "hp": 23,
+          "cols": [
+            4
+          ]
+        }
+      ],
+      "items": []
+    },
+    "77": {
+      "enemies": [
+        {
+          "kind": "small",
+          "row": 1,
+          "hp": 22,
+          "cols": [
+            1
+          ]
+        }
+      ],
+      "items": []
+    },
+    "78": {
+      "enemies": [
+        {
+          "kind": "small",
+          "row": 1,
+          "hp": 23,
+          "cols": [
+            0
+          ]
+        }
+      ],
+      "items": []
+    },
+    "79": {
+      "enemies": [],
+      "items": []
+    },
+    "80": {
+      "enemies": [
+        {
+          "kind": "small",
+          "row": 2,
+          "hp": 23,
+          "cols": [
+            0
+          ]
+        },
+        {
+          "kind": "big",
+          "row": 2,
+          "hp": 34,
+          "cols": [
+            1,
+            2
+          ]
+        }
+      ],
+      "items": [
+        {
+          "kind": "scroll",
+          "row": 2,
+          "col": 4
+        }
+      ]
+    },
+    "81": {
+      "enemies": [],
+      "items": []
+    },
+    "82": {
+      "enemies": [
+        {
+          "kind": "small",
+          "row": 1,
+          "hp": 23,
+          "cols": [
+            3
+          ]
+        }
+      ],
+      "items": [
+        {
+          "kind": "scroll",
+          "row": 1,
+          "col": 0
+        }
+      ]
+    },
+    "83": {
+      "enemies": [
+        {
+          "kind": "small",
+          "row": 1,
+          "hp": 22,
+          "cols": [
+            0
+          ]
+        }
+      ],
+      "items": []
+    },
+    "84": {
+      "enemies": [
+        {
+          "kind": "small",
+          "row": 1,
+          "hp": 23,
+          "cols": [
+            2
+          ]
+        }
+      ],
+      "items": [
+        {
+          "kind": "scroll",
+          "row": 1,
+          "col": 1
+        }
+      ]
+    },
+    "85": {
+      "enemies": [
+        {
+          "kind": "small",
+          "row": 1,
+          "hp": 24,
+          "cols": [
+            4
+          ]
+        }
+      ],
+      "items": [
+        {
+          "kind": "jar",
+          "row": 1,
+          "col": 0
+        }
+      ]
+    },
+    "86": {
+      "enemies": [
+        {
+          "kind": "small",
+          "row": 1,
+          "hp": 26,
+          "cols": [
+            4
+          ]
+        }
+      ],
+      "items": []
+    },
+    "87": {
+      "enemies": [
+        {
+          "kind": "small",
+          "row": 1,
+          "hp": 25,
+          "cols": [
+            1
+          ]
+        }
+      ],
+      "items": []
+    },
+    "88": {
+      "enemies": [
+        {
+          "kind": "small",
+          "row": 1,
+          "hp": 26,
+          "cols": [
+            0
+          ]
+        }
+      ],
+      "items": []
+    },
+    "89": {
+      "enemies": [],
+      "items": []
+    },
+    "90": {
+      "enemies": [
+        {
+          "kind": "small",
+          "row": 2,
+          "hp": 26,
+          "cols": [
+            0
+          ]
+        },
+        {
+          "kind": "big",
+          "row": 2,
+          "hp": 40,
+          "cols": [
+            1,
+            2
+          ]
+        }
+      ],
+      "items": [
+        {
+          "kind": "scroll",
+          "row": 2,
+          "col": 4
+        }
+      ]
+    },
+    "91": {
+      "enemies": [],
+      "items": []
+    },
+    "92": {
+      "enemies": [
+        {
+          "kind": "small",
+          "row": 1,
+          "hp": 26,
+          "cols": [
+            3
+          ]
+        }
+      ],
+      "items": [
+        {
+          "kind": "scroll",
+          "row": 1,
+          "col": 0
+        }
+      ]
+    },
+    "93": {
+      "enemies": [
+        {
+          "kind": "small",
+          "row": 1,
+          "hp": 25,
+          "cols": [
+            0
+          ]
+        }
+      ],
+      "items": []
+    },
+    "94": {
+      "enemies": [
+        {
+          "kind": "small",
+          "row": 1,
+          "hp": 26,
+          "cols": [
+            2
+          ]
+        }
+      ],
+      "items": [
+        {
+          "kind": "scroll",
+          "row": 1,
+          "col": 1
+        }
+      ]
+    },
+    "95": {
+      "enemies": [
+        {
+          "kind": "small",
+          "row": 1,
+          "hp": 27,
+          "cols": [
+            4
+          ]
+        }
+      ],
+      "items": [
+        {
+          "kind": "jar",
+          "row": 1,
+          "col": 0
+        }
+      ]
+    },
+    "96": {
+      "enemies": [
+        {
+          "kind": "small",
+          "row": 1,
+          "hp": 29,
+          "cols": [
+            4
+          ]
+        }
+      ],
+      "items": []
+    },
+    "97": {
+      "enemies": [
+        {
+          "kind": "small",
+          "row": 1,
+          "hp": 28,
+          "cols": [
+            1
+          ]
+        }
+      ],
+      "items": []
+    },
+    "98": {
+      "enemies": [
+        {
+          "kind": "small",
+          "row": 1,
+          "hp": 29,
+          "cols": [
+            0
+          ]
+        }
+      ],
+      "items": []
+    },
+    "99": {
+      "enemies": [],
+      "items": []
+    },
+    "100": {
+      "enemies": [
+        {
+          "kind": "small",
+          "row": 2,
+          "hp": 29,
+          "cols": [
+            0
+          ]
+        },
+        {
+          "kind": "big",
+          "row": 2,
+          "hp": 46,
+          "cols": [
+            1,
+            2
+          ]
+        }
+      ],
+      "items": [
+        {
+          "kind": "scroll",
+          "row": 2,
+          "col": 4
+        }
+      ]
+    },
+    "101": {
+      "enemies": [],
+      "items": []
+    },
+    "102": {
+      "enemies": [
+        {
+          "kind": "small",
+          "row": 1,
+          "hp": 29,
+          "cols": [
+            3
+          ]
+        }
+      ],
+      "items": [
+        {
+          "kind": "scroll",
+          "row": 1,
+          "col": 0
+        }
+      ]
+    },
+    "103": {
+      "enemies": [
+        {
+          "kind": "small",
+          "row": 1,
+          "hp": 28,
+          "cols": [
+            0
+          ]
+        }
+      ],
+      "items": []
+    },
+    "104": {
+      "enemies": [
+        {
+          "kind": "small",
+          "row": 1,
+          "hp": 29,
+          "cols": [
+            2
+          ]
+        }
+      ],
+      "items": [
+        {
+          "kind": "scroll",
+          "row": 1,
+          "col": 1
+        }
+      ]
+    },
+    "105": {
+      "enemies": [
+        {
+          "kind": "small",
+          "row": 1,
+          "hp": 30,
+          "cols": [
+            4
+          ]
+        }
+      ],
+      "items": [
+        {
+          "kind": "jar",
+          "row": 1,
+          "col": 0
+        }
+      ]
+    },
+    "106": {
+      "enemies": [
+        {
+          "kind": "small",
+          "row": 1,
+          "hp": 32,
+          "cols": [
+            4
+          ]
+        }
+      ],
+      "items": []
+    },
+    "107": {
+      "enemies": [
+        {
+          "kind": "small",
+          "row": 1,
+          "hp": 31,
+          "cols": [
+            1
+          ]
+        }
+      ],
+      "items": []
+    },
+    "108": {
+      "enemies": [
+        {
+          "kind": "small",
+          "row": 1,
+          "hp": 32,
+          "cols": [
+            0
+          ]
+        }
+      ],
+      "items": []
+    },
+    "109": {
+      "enemies": [],
+      "items": []
+    },
+    "110": {
+      "enemies": [
+        {
+          "kind": "small",
+          "row": 2,
+          "hp": 32,
+          "cols": [
+            0
+          ]
+        },
+        {
+          "kind": "big",
+          "row": 2,
+          "hp": 52,
+          "cols": [
+            1,
+            2
+          ]
+        }
+      ],
+      "items": [
+        {
+          "kind": "scroll",
+          "row": 2,
+          "col": 4
+        }
+      ]
+    },
+    "111": {
+      "enemies": [],
+      "items": []
+    },
+    "112": {
+      "enemies": [
+        {
+          "kind": "small",
+          "row": 1,
+          "hp": 32,
+          "cols": [
+            3
+          ]
+        }
+      ],
+      "items": [
+        {
+          "kind": "scroll",
+          "row": 1,
+          "col": 0
+        }
+      ]
+    },
+    "113": {
+      "enemies": [
+        {
+          "kind": "small",
+          "row": 1,
+          "hp": 31,
+          "cols": [
+            0
+          ]
+        }
+      ],
+      "items": []
+    },
+    "114": {
+      "enemies": [
+        {
+          "kind": "small",
+          "row": 1,
+          "hp": 32,
+          "cols": [
+            2
+          ]
+        }
+      ],
+      "items": [
+        {
+          "kind": "scroll",
+          "row": 1,
+          "col": 1
+        }
+      ]
+    },
+    "115": {
+      "enemies": [
+        {
+          "kind": "small",
+          "row": 1,
+          "hp": 33,
+          "cols": [
+            4
+          ]
+        }
+      ],
+      "items": [
+        {
+          "kind": "jar",
+          "row": 1,
+          "col": 0
+        }
+      ]
+    },
+    "116": {
+      "enemies": [
+        {
+          "kind": "small",
+          "row": 1,
+          "hp": 35,
+          "cols": [
+            4
+          ]
+        }
+      ],
+      "items": []
+    },
+    "117": {
+      "enemies": [
+        {
+          "kind": "small",
+          "row": 1,
+          "hp": 34,
+          "cols": [
+            1
+          ]
+        }
+      ],
+      "items": []
+    }
+  }
+}

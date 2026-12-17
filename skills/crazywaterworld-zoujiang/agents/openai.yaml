@@ -1,0 +1,4 @@
+interface:
+  display_name: "疯狂水世界·走江踏浪"
+  short_description: "本地识别棋盘并安全执行疯狂水世界走江踏浪自动对局与离线调优"
+  default_prompt: "使用 $crazywaterworld-zoujiang 识别并安全执行一局疯狂水世界·走江踏浪。"

@@ -1,0 +1,20 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Local MuMu runs, screenshots, replay frames, and debugging artifacts
+logs/
+work/
+data/replay/
+data/current_replay/
+data/*.png
+data/*.jpg
+data/*.jpeg
+data/hp_clusters.json
+
+# Editor / OS files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

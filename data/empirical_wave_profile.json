@@ -1,0 +1,1295 @@
+{
+  "observed_cases": 2,
+  "observed_max_round": 74,
+  "rounds": {
+    "1": {
+      "small_counts": [
+        1,
+        1
+      ],
+      "small_hps": [
+        1,
+        1
+      ],
+      "big_present": [
+        0,
+        0
+      ],
+      "big_hps": [],
+      "item_counts": [
+        0,
+        0
+      ]
+    },
+    "2": {
+      "small_counts": [
+        1,
+        1
+      ],
+      "small_hps": [
+        1,
+        1
+      ],
+      "big_present": [
+        0,
+        0
+      ],
+      "big_hps": [],
+      "item_counts": [
+        0,
+        0
+      ]
+    },
+    "3": {
+      "small_counts": [
+        1,
+        1
+      ],
+      "small_hps": [
+        1,
+        1
+      ],
+      "big_present": [
+        0,
+        0
+      ],
+      "big_hps": [],
+      "item_counts": [
+        0,
+        0
+      ]
+    },
+    "4": {
+      "small_counts": [
+        1,
+        1
+      ],
+      "small_hps": [
+        1,
+        1
+      ],
+      "big_present": [
+        0,
+        0
+      ],
+      "big_hps": [],
+      "item_counts": [
+        0,
+        0
+      ]
+    },
+    "5": {
+      "small_counts": [
+        1,
+        1
+      ],
+      "small_hps": [
+        1,
+        1
+      ],
+      "big_present": [
+        0,
+        0
+      ],
+      "big_hps": [],
+      "item_counts": [
+        1,
+        1
+      ]
+    },
+    "6": {
+      "small_counts": [
+        1,
+        1
+      ],
+      "small_hps": [
+        1,
+        1
+      ],
+      "big_present": [
+        0,
+        0
+      ],
+      "big_hps": [],
+      "item_counts": [
+        0,
+        0
+      ]
+    },
+    "7": {
+      "small_counts": [
+        1,
+        1
+      ],
+      "small_hps": [
+        2,
+        1
+      ],
+      "big_present": [
+        0,
+        0
+      ],
+      "big_hps": [],
+      "item_counts": [
+        0,
+        1
+      ]
+    },
+    "8": {
+      "small_counts": [
+        1,
+        1
+      ],
+      "small_hps": [
+        1,
+        2
+      ],
+      "big_present": [
+        0,
+        0
+      ],
+      "big_hps": [],
+      "item_counts": [
+        0,
+        0
+      ]
+    },
+    "9": {
+      "small_counts": [
+        1,
+        1
+      ],
+      "small_hps": [
+        2,
+        2
+      ],
+      "big_present": [
+        1,
+        1
+      ],
+      "big_hps": [
+        4,
+        5
+      ],
+      "item_counts": [
+        0,
+        0
+      ]
+    },
+    "10": {
+      "small_counts": [
+        1,
+        0
+      ],
+      "small_hps": [
+        1
+      ],
+      "big_present": [
+        0,
+        0
+      ],
+      "big_hps": [],
+      "item_counts": [
+        0,
+        0
+      ]
+    },
+    "11": {
+      "small_counts": [
+        1,
+        1
+      ],
+      "small_hps": [
+        1,
+        1
+      ],
+      "big_present": [
+        0,
+        0
+      ],
+      "big_hps": [],
+      "item_counts": [
+        1,
+        0
+      ]
+    },
+    "12": {
+      "small_counts": [
+        1,
+        1
+      ],
+      "small_hps": [
+        1,
+        2
+      ],
+      "big_present": [
+        0,
+        0
+      ],
+      "big_hps": [],
+      "item_counts": [
+        0,
+        0
+      ]
+    },
+    "13": {
+      "small_counts": [
+        1,
+        1
+      ],
+      "small_hps": [
+        1,
+        1
+      ],
+      "big_present": [
+        0,
+        0
+      ],
+      "big_hps": [],
+      "item_counts": [
+        0,
+        1
+      ]
+    },
+    "14": {
+      "small_counts": [
+        1,
+        1
+      ],
+      "small_hps": [
+        2,
+        1
+      ],
+      "big_present": [
+        0,
+        0
+      ],
+      "big_hps": [],
+      "item_counts": [
+        0,
+        1
+      ]
+    },
+    "15": {
+      "small_counts": [
+        1,
+        1
+      ],
+      "small_hps": [
+        3,
+        2
+      ],
+      "big_present": [
+        0,
+        0
+      ],
+      "big_hps": [],
+      "item_counts": [
+        0,
+        0
+      ]
+    },
+    "16": {
+      "small_counts": [
+        1,
+        1
+      ],
+      "small_hps": [
+        2,
+        3
+      ],
+      "big_present": [
+        0,
+        0
+      ],
+      "big_hps": [],
+      "item_counts": [
+        0,
+        0
+      ]
+    },
+    "17": {
+      "small_counts": [
+        1,
+        1
+      ],
+      "small_hps": [
+        3,
+        5
+      ],
+      "big_present": [
+        0,
+        0
+      ],
+      "big_hps": [],
+      "item_counts": [
+        1,
+        0
+      ]
+    },
+    "18": {
+      "small_counts": [
+        1,
+        1
+      ],
+      "small_hps": [
+        1,
+        5
+      ],
+      "big_present": [
+        0,
+        0
+      ],
+      "big_hps": [],
+      "item_counts": [
+        0,
+        0
+      ]
+    },
+    "19": {
+      "small_counts": [
+        1,
+        1
+      ],
+      "small_hps": [
+        3,
+        3
+      ],
+      "big_present": [
+        1,
+        1
+      ],
+      "big_hps": [
+        5,
+        7
+      ],
+      "item_counts": [
+        0,
+        1
+      ]
+    },
+    "20": {
+      "small_counts": [
+        1,
+        1
+      ],
+      "small_hps": [
+        3,
+        4
+      ],
+      "big_present": [
+        0,
+        0
+      ],
+      "big_hps": [],
+      "item_counts": [
+        1,
+        0
+      ]
+    },
+    "21": {
+      "small_counts": [
+        1,
+        1
+      ],
+      "small_hps": [
+        3,
+        4
+      ],
+      "big_present": [
+        0,
+        0
+      ],
+      "big_hps": [],
+      "item_counts": [
+        0,
+        0
+      ]
+    },
+    "22": {
+      "small_counts": [
+        1,
+        1
+      ],
+      "small_hps": [
+        3,
+        5
+      ],
+      "big_present": [
+        0,
+        0
+      ],
+      "big_hps": [],
+      "item_counts": [
+        1,
+        0
+      ]
+    },
+    "23": {
+      "small_counts": [
+        1,
+        1
+      ],
+      "small_hps": [
+        3,
+        5
+      ],
+      "big_present": [
+        0,
+        0
+      ],
+      "big_hps": [],
+      "item_counts": [
+        1,
+        0
+      ]
+    },
+    "24": {
+      "small_counts": [
+        1,
+        1
+      ],
+      "small_hps": [
+        4,
+        4
+      ],
+      "big_present": [
+        0,
+        0
+      ],
+      "big_hps": [],
+      "item_counts": [
+        0,
+        1
+      ]
+    },
+    "25": {
+      "small_counts": [
+        1,
+        1
+      ],
+      "small_hps": [
+        5,
+        4
+      ],
+      "big_present": [
+        0,
+        0
+      ],
+      "big_hps": [],
+      "item_counts": [
+        1,
+        0
+      ]
+    },
+    "26": {
+      "small_counts": [
+        1,
+        0
+      ],
+      "small_hps": [
+        6
+      ],
+      "big_present": [
+        0,
+        0
+      ],
+      "big_hps": [],
+      "item_counts": [
+        0,
+        0
+      ]
+    },
+    "27": {
+      "small_counts": [
+        1,
+        2
+      ],
+      "small_hps": [
+        8,
+        4,
+        4
+      ],
+      "big_present": [
+        0,
+        0
+      ],
+      "big_hps": [],
+      "item_counts": [
+        0,
+        0
+      ]
+    },
+    "28": {
+      "small_counts": [
+        1,
+        0
+      ],
+      "small_hps": [
+        7
+      ],
+      "big_present": [
+        0,
+        0
+      ],
+      "big_hps": [],
+      "item_counts": [
+        1,
+        0
+      ]
+    },
+    "29": {
+      "small_counts": [
+        1,
+        1
+      ],
+      "small_hps": [
+        8,
+        5
+      ],
+      "big_present": [
+        1,
+        0
+      ],
+      "big_hps": [
+        12
+      ],
+      "item_counts": [
+        0,
+        0
+      ]
+    },
+    "30": {
+      "small_counts": [
+        1,
+        2
+      ],
+      "small_hps": [
+        7,
+        5,
+        4
+      ],
+      "big_present": [
+        0,
+        1
+      ],
+      "big_hps": [
+        9
+      ],
+      "item_counts": [
+        1,
+        0
+      ]
+    },
+    "31": {
+      "small_counts": [
+        1,
+        1
+      ],
+      "small_hps": [
+        8,
+        6
+      ],
+      "big_present": [
+        0,
+        0
+      ],
+      "big_hps": [],
+      "item_counts": [
+        0,
+        0
+      ]
+    },
+    "32": {
+      "small_counts": [
+        1,
+        1
+      ],
+      "small_hps": [
+        7,
+        6
+      ],
+      "big_present": [
+        0,
+        0
+      ],
+      "big_hps": [],
+      "item_counts": [
+        0,
+        0
+      ]
+    },
+    "33": {
+      "small_counts": [
+        1,
+        1
+      ],
+      "small_hps": [
+        9,
+        7
+      ],
+      "big_present": [
+        0,
+        0
+      ],
+      "big_hps": [],
+      "item_counts": [
+        0,
+        0
+      ]
+    },
+    "34": {
+      "small_counts": [
+        0,
+        0
+      ],
+      "small_hps": [],
+      "big_present": [
+        0,
+        0
+      ],
+      "big_hps": [],
+      "item_counts": [
+        0,
+        0
+      ]
+    },
+    "35": {
+      "small_counts": [
+        2,
+        1
+      ],
+      "small_hps": [
+        8,
+        6,
+        7
+      ],
+      "big_present": [
+        0,
+        0
+      ],
+      "big_hps": [],
+      "item_counts": [
+        0,
+        0
+      ]
+    },
+    "36": {
+      "small_counts": [
+        0,
+        2
+      ],
+      "small_hps": [
+        7,
+        5
+      ],
+      "big_present": [
+        0,
+        0
+      ],
+      "big_hps": [],
+      "item_counts": [
+        0,
+        2
+      ]
+    },
+    "37": {
+      "small_counts": [
+        2,
+        0
+      ],
+      "small_hps": [
+        9,
+        6
+      ],
+      "big_present": [
+        0,
+        0
+      ],
+      "big_hps": [],
+      "item_counts": [
+        2,
+        0
+      ]
+    },
+    "38": {
+      "small_counts": [
+        1,
+        2
+      ],
+      "small_hps": [
+        11,
+        7,
+        7
+      ],
+      "big_present": [
+        0,
+        0
+      ],
+      "big_hps": [],
+      "item_counts": [
+        0,
+        0
+      ]
+    },
+    "39": {
+      "small_counts": [
+        1,
+        1
+      ],
+      "small_hps": [
+        13,
+        7
+      ],
+      "big_present": [
+        1,
+        1
+      ],
+      "big_hps": [
+        16,
+        13
+      ],
+      "item_counts": [
+        0,
+        1
+      ]
+    },
+    "40": {
+      "small_counts": [
+        0,
+        1
+      ],
+      "small_hps": [
+        9
+      ],
+      "big_present": [
+        0,
+        0
+      ],
+      "big_hps": [],
+      "item_counts": [
+        0,
+        0
+      ]
+    },
+    "41": {
+      "small_counts": [
+        2,
+        1
+      ],
+      "small_hps": [
+        11,
+        11,
+        11
+      ],
+      "big_present": [
+        0,
+        0
+      ],
+      "big_hps": [],
+      "item_counts": [
+        1,
+        0
+      ]
+    },
+    "42": {
+      "small_counts": [
+        1,
+        1
+      ],
+      "small_hps": [
+        12,
+        13
+      ],
+      "big_present": [
+        0,
+        0
+      ],
+      "big_hps": [],
+      "item_counts": [
+        0,
+        0
+      ]
+    },
+    "43": {
+      "small_counts": [
+        1
+      ],
+      "small_hps": [
+        12
+      ],
+      "big_present": [
+        0
+      ],
+      "big_hps": [],
+      "item_counts": [
+        0
+      ]
+    },
+    "44": {
+      "small_counts": [
+        1
+      ],
+      "small_hps": [
+        13
+      ],
+      "big_present": [
+        0
+      ],
+      "big_hps": [],
+      "item_counts": [
+        1
+      ]
+    },
+    "45": {
+      "small_counts": [
+        1
+      ],
+      "small_hps": [
+        13
+      ],
+      "big_present": [
+        0
+      ],
+      "big_hps": [],
+      "item_counts": [
+        0
+      ]
+    },
+    "46": {
+      "small_counts": [
+        1
+      ],
+      "small_hps": [
+        15
+      ],
+      "big_present": [
+        0
+      ],
+      "big_hps": [],
+      "item_counts": [
+        0
+      ]
+    },
+    "47": {
+      "small_counts": [
+        1
+      ],
+      "small_hps": [
+        13
+      ],
+      "big_present": [
+        0
+      ],
+      "big_hps": [],
+      "item_counts": [
+        0
+      ]
+    },
+    "48": {
+      "small_counts": [
+        1
+      ],
+      "small_hps": [
+        16
+      ],
+      "big_present": [
+        0
+      ],
+      "big_hps": [],
+      "item_counts": [
+        0
+      ]
+    },
+    "49": {
+      "small_counts": [
+        1
+      ],
+      "small_hps": [
+        16
+      ],
+      "big_present": [
+        1
+      ],
+      "big_hps": [
+        20
+      ],
+      "item_counts": [
+        0
+      ]
+    },
+    "50": {
+      "small_counts": [
+        0
+      ],
+      "small_hps": [],
+      "big_present": [
+        0
+      ],
+      "big_hps": [],
+      "item_counts": [
+        0
+      ]
+    },
+    "51": {
+      "small_counts": [
+        2
+      ],
+      "small_hps": [
+        14,
+        11
+      ],
+      "big_present": [
+        0
+      ],
+      "big_hps": [],
+      "item_counts": [
+        1
+      ]
+    },
+    "52": {
+      "small_counts": [
+        1
+      ],
+      "small_hps": [
+        14
+      ],
+      "big_present": [
+        0
+      ],
+      "big_hps": [],
+      "item_counts": [
+        1
+      ]
+    },
+    "53": {
+      "small_counts": [
+        1
+      ],
+      "small_hps": [
+        14
+      ],
+      "big_present": [
+        0
+      ],
+      "big_hps": [],
+      "item_counts": [
+        0
+      ]
+    },
+    "54": {
+      "small_counts": [
+        1
+      ],
+      "small_hps": [
+        15
+      ],
+      "big_present": [
+        0
+      ],
+      "big_hps": [],
+      "item_counts": [
+        0
+      ]
+    },
+    "55": {
+      "small_counts": [
+        1
+      ],
+      "small_hps": [
+        17
+      ],
+      "big_present": [
+        0
+      ],
+      "big_hps": [],
+      "item_counts": [
+        0
+      ]
+    },
+    "56": {
+      "small_counts": [
+        0
+      ],
+      "small_hps": [],
+      "big_present": [
+        0
+      ],
+      "big_hps": [],
+      "item_counts": [
+        0
+      ]
+    },
+    "57": {
+      "small_counts": [
+        2
+      ],
+      "small_hps": [
+        18,
+        17
+      ],
+      "big_present": [
+        0
+      ],
+      "big_hps": [],
+      "item_counts": [
+        1
+      ]
+    },
+    "58": {
+      "small_counts": [
+        1
+      ],
+      "small_hps": [
+        18
+      ],
+      "big_present": [
+        0
+      ],
+      "big_hps": [],
+      "item_counts": [
+        1
+      ]
+    },
+    "59": {
+      "small_counts": [
+        1
+      ],
+      "small_hps": [
+        17
+      ],
+      "big_present": [
+        1
+      ],
+      "big_hps": [
+        26
+      ],
+      "item_counts": [
+        0
+      ]
+    },
+    "60": {
+      "small_counts": [
+        1
+      ],
+      "small_hps": [
+        17
+      ],
+      "big_present": [
+        0
+      ],
+      "big_hps": [],
+      "item_counts": [
+        0
+      ]
+    },
+    "61": {
+      "small_counts": [
+        1
+      ],
+      "small_hps": [
+        16
+      ],
+      "big_present": [
+        0
+      ],
+      "big_hps": [],
+      "item_counts": [
+        0
+      ]
+    },
+    "62": {
+      "small_counts": [
+        1
+      ],
+      "small_hps": [
+        17
+      ],
+      "big_present": [
+        0
+      ],
+      "big_hps": [],
+      "item_counts": [
+        1
+      ]
+    },
+    "63": {
+      "small_counts": [
+        1
+      ],
+      "small_hps": [
+        20
+      ],
+      "big_present": [
+        0
+      ],
+      "big_hps": [],
+      "item_counts": [
+        0
+      ]
+    },
+    "64": {
+      "small_counts": [
+        1
+      ],
+      "small_hps": [
+        20
+      ],
+      "big_present": [
+        0
+      ],
+      "big_hps": [],
+      "item_counts": [
+        0
+      ]
+    },
+    "65": {
+      "small_counts": [
+        1
+      ],
+      "small_hps": [
+        18
+      ],
+      "big_present": [
+        0
+      ],
+      "big_hps": [],
+      "item_counts": [
+        1
+      ]
+    },
+    "66": {
+      "small_counts": [
+        1
+      ],
+      "small_hps": [
+        20
+      ],
+      "big_present": [
+        0
+      ],
+      "big_hps": [],
+      "item_counts": [
+        0
+      ]
+    },
+    "67": {
+      "small_counts": [
+        1
+      ],
+      "small_hps": [
+        19
+      ],
+      "big_present": [
+        0
+      ],
+      "big_hps": [],
+      "item_counts": [
+        0
+      ]
+    },
+    "68": {
+      "small_counts": [
+        1
+      ],
+      "small_hps": [
+        20
+      ],
+      "big_present": [
+        0
+      ],
+      "big_hps": [],
+      "item_counts": [
+        0
+      ]
+    },
+    "69": {
+      "small_counts": [
+        0
+      ],
+      "small_hps": [],
+      "big_present": [
+        0
+      ],
+      "big_hps": [],
+      "item_counts": [
+        0
+      ]
+    },
+    "70": {
+      "small_counts": [
+        1
+      ],
+      "small_hps": [
+        20
+      ],
+      "big_present": [
+        1
+      ],
+      "big_hps": [
+        28
+      ],
+      "item_counts": [
+        1
+      ]
+    },
+    "71": {
+      "small_counts": [
+        0
+      ],
+      "small_hps": [],
+      "big_present": [
+        0
+      ],
+      "big_hps": [],
+      "item_counts": [
+        0
+      ]
+    },
+    "72": {
+      "small_counts": [
+        1
+      ],
+      "small_hps": [
+        20
+      ],
+      "big_present": [
+        0
+      ],
+      "big_hps": [],
+      "item_counts": [
+        1
+      ]
+    },
+    "73": {
+      "small_counts": [
+        1
+      ],
+      "small_hps": [
+        19
+      ],
+      "big_present": [
+        0
+      ],
+      "big_hps": [],
+      "item_counts": [
+        0
+      ]
+    },
+    "74": {
+      "small_counts": [
+        1
+      ],
+      "small_hps": [
+        20
+      ],
+      "big_present": [
+        0
+      ],
+      "big_hps": [],
+      "item_counts": [
+        1
+      ]
+    }
+  }
+}
